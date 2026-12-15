@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GNZ | Generation Next</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #101B2B;
+            color: #E9DFC9;
+            font-family: Georgia, serif;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 28px 8%;
+            border-bottom: 1px solid #344052;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+            letter-spacing: 4px;
+        }
+
+        nav a {
+            color: #E9DFC9;
+            text-decoration: none;
+            margin-left: 28px;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+        }
+
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 80px 12%;
+        }
+
+        .tagline {
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            letter-spacing: 4px;
+            margin-bottom: 35px;
+            color: #BDAF96;
+        }
+
+        h1 {
+            font-size: clamp(45px, 8vw, 90px);
+            font-weight: normal;
+            line-height: 1.1;
+            max-width: 850px;
+            margin-bottom: 30px;
+        }
+
+        .intro {
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.9;
+            max-width: 650px;
+            color: #D0C6B4;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 38px;
+            padding: 15px 28px;
+            border: 1px solid #C8B99E;
+            color: #E9DFC9;
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+            letter-spacing: 1px;
+            width: fit-content;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #E9DFC9;
+            color: #101B2B;
+        }
+
+        footer {
+            padding: 25px 8%;
+            border-top: 1px solid #344052;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            color: #BDAF96;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 8px;
+                font-size: 11px;
+            }
+
+            .hero {
+                padding: 70px 8%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">GNZ.</div>
+
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#about">ABOUT</a>
+            <a href="#voice">OUR VOICE</a>
+        </nav>
+    </header>
+
+    <main id="home">
+        <section class="hero">
+
+            <p class="tagline">GENERATION NEXT · A NEW PERSPECTIVE</p>
+
+            <h1>
+                Age is a measure of time,
+                never a measure of potential.
+            </h1>
+
+            <p class="intro">
+                We are not waiting for the world to hand us
+                a seat at the table. We are preparing,
+                questioning and contributing to the
+                conversations that shape it.
+
+                We are more than a generation defined by
+                trends. We are individuals with perspectives,
+                convictions, curiosity and the courage to engage.
+            </p>
+
+            <a href="#about" class="button">
+                DISCOVER GNZ →
+            </a>
+
+        </section>
+    </main>
+
+    <footer>
+        © 2026 GNZ. THE NEXT GENERATION.
+    </footer>
+
+</body>
+</html>
