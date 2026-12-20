@@ -1,37 +1,21 @@
+const toggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.nav');
 
-const menuButton = document.querySelector(".menu-button");
-const navigation = document.querySelector(".navigation");
+toggle.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
 
-if (menuButton && navigation) {
+  toggle.setAttribute('aria-expanded', String(open));
+  toggle.textContent = open ? '×' : '☰';
+});
 
-  menuButton.addEventListener("click", () => {
-
-    const open = navigation.classList.toggle("open");
-
-    menuButton.setAttribute("aria-expanded", String(open));
-
-    menuButton.textContent = open ? "Close" : "Menu";
-
+nav.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    nav.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.textContent = '☰';
   });
+});
 
-  navigation.querySelectorAll("a").forEach((link) => {
-
-    link.addEventListener("click", () => {
-
-      navigation.classList.remove("open");
-
-      menuButton.setAttribute("aria-expanded", "false");
-
-      menuButton.textContent = "Menu";
-
-    });
-
-  });
-
-}
-
-const year = document.getElementById("year");
-
-if (year) {
-  year.textContent = new Date().getFullYear();
-}
+document.getElementById('year').textContent =
+  new Date().getFullYear();
+ 
