@@ -2,205 +2,439 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="GNZ — Global Perspectives. New Narratives. Zero Limitations by Age. An international platform for young people to engage with the world.">
+<title>GNZ — Global Perspectives. New Narratives.</title>
 
-    <title>GNZ | Generation Next</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            background-color: #101B2B;
-            color: #E9DFC9;
-            font-family: Georgia, serif;
-        }
-
-        header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 28px 8%;
-            border-bottom: 1px solid #344052;
-        }
-
-        .logo {
-                width: 65px;
-                height: 65px;
-                object-fit: contain;
-                display: block;
-                flex-shrink: 0;
-        }
-
-        nav a {
-            color: #E9DFC9;
-            text-decoration: none;
-            margin-left: 28px;
-            font-family: Arial, sans-serif;
-            font-size: 13px;
-        }
-
-        .hero {
-            min-height: 80vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            padding: 80px 12%;
-        }
-
-        .tagline {
-            font-family: Arial, sans-serif;
-            font-size: 12px;
-            letter-spacing: 4px;
-            margin-bottom: 35px;
-            color: #BDAF96;
-        }
-
-        h1 {
-            font-size: clamp(45px, 8vw, 90px);
-            font-weight: normal;
-            line-height: 1.1;
-            max-width: 850px;
-            margin-bottom: 30px;
-        }
-
-        .intro {
-            font-family: Arial, sans-serif;
-            font-size: 16px;
-            line-height: 1.9;
-            max-width: 650px;
-            color: #D0C6B4;
-        }
-
-        .button {
-            display: inline-block;
-            margin-top: 38px;
-            padding: 15px 28px;
-            border: 1px solid #C8B99E;
-            color: #E9DFC9;
-            text-decoration: none;
-            font-family: Arial, sans-serif;
-            font-size: 13px;
-            letter-spacing: 1px;
-            width: fit-content;
-            transition: 0.3s;
-        }
-
-        .button:hover {
-            background: #E9DFC9;
-            color: #101B2B;
-        }
-
-        footer {
-            padding: 25px 8%;
-            border-top: 1px solid #344052;
-            font-family: Arial, sans-serif;
-            font-size: 12px;
-            color: #BDAF96;
-        }
-
-        @media (max-width: 600px) {
-            header {
-                flex-direction: column;
-                gap: 20px;
-            }
-
-            nav a {
-                margin: 0 8px;
-                font-size: 11px;
-            }
-
-            .hero {
-                padding: 70px 8%;
-            }
-        }
-    </style>
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+<div class="topline">
+A GLOBAL PLATFORM FOR YOUNG PERSPECTIVES
+<span>·</span>
+EST. TO CONNECT IDEAS ACROSS BORDERS
+</div>
 
-        
-<header>
-  
-<img
-  
-    src="./logo.webp" alt="GNZ Logo" class="logo">
-    alt="GNZ Logo"
-    class="logo"
->
-<nav>
-    <a href="#about">About GNZ</a>
+<header class="header">
+  <a class="brand" href="#home" aria-label="GNZ home">
+    <span class="brand-mark">G<span>N</span>Z</span>
+    <small>GLOBAL YOUTH PERSPECTIVES</small>
+  </a>
+
+  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+  <nav class="nav">
+    <a href="#about">About</a>
     <a href="#programme">Flagship Programme</a>
-    <a href="#roadmap">Launch Roadmap</a>
-    <a href="#applications">Applications</a>
+    <a href="#roadmap">Roadmap</a>
     <a href="#impact">Our Impact</a>
     <a href="#contact">Contact</a>
-</nav>
- 
+    <a class="nav-apply" href="#apply">Apply to GNZ <span>↗</span></a>
+  </nav>
 </header>
 
+<main>
 
-    <main id="home">
-        <section class="hero">
-
-            <p class="tagline">GENERATION NEXT · A NEW PERSPECTIVE</p>
-
-            <h1>
-                Age is a measure of time,
-                never a measure of potential.
-            </h1>
-
-            <p class="intro">
-                We are not waiting for the world to hand us
-                a seat at the table. We are preparing,
-                questioning and contributing to the
-                conversations that shape it.
-
-                We are more than a generation defined by
-                trends. We are individuals with perspectives,
-                convictions, curiosity and the courage to engage.
-            </p>
-
-            <a href="#about" class="button">
-                DISCOVER GNZ →
-            </a>
-      </section>
-
-        
-<section id="about" class="about-section">
-    <p class="section-label">WHO WE ARE</p>
-
-    <h2>About GNZ</h2>
-
-    <p class="about-intro">
-        GNZ is a youth-led initiative built on the belief
-        that age should never limit the ability to understand,
-        question and contribute to the world.
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <p class="eyebrow">
+      <span class="eyebrow-line"></span>
+      GLOBAL PERSPECTIVES. NEW NARRATIVES.
     </p>
 
-    <p>
-        Bringing together young perspectives from across
-        countries, GNZ aims to create a space for global
-        awareness, meaningful dialogue and collaborative action.
+    <h1>A generation<br>without <em>boundaries.</em></h1>
+
+    <p class="hero-intro">
+      A space for young people to question, understand and engage with the world — bringing perspectives together across borders.
     </p>
 
-    <p>
-        Through research, discussions and international
-        programmes, we encourage young people to engage
-        with the issues shaping our world.
-    </p>
+    <div class="hero-actions">
+      <a class="button button-light" href="#about">Discover GNZ <span>↗</span></a>
+      <a class="text-link" href="#programme">Explore the flagship programme <span>→</span></a>
+    </div>
+
+    <div class="hero-note">
+      <span class="note-dot"></span>
+      THINK GLOBALLY. SPEAK WITH PURPOSE.
+    </div>
+  </div>
+
+  <div class="hero-art" aria-label="Abstract editorial illustration of a connected world">
+    <div class="orbit orbit-one"></div>
+    <div class="orbit orbit-two"></div>
+    <div class="globe">
+      <div class="globe-lines"></div>
+      <span class="globe-label">ONE WORLD<br>MANY PERSPECTIVES</span>
+    </div>
+    <span class="art-tag tag-top">IDEAS HAVE<br>NO BORDERS.</span>
+    <span class="art-tag tag-bottom">THE NEXT<br>CONVERSATION<br>STARTS HERE.</span>
+    <div class="art-index">GNZ / 001</div>
+  </div>
+
+  <div class="hero-bottom">
+    <span>01 — A PLATFORM FOR PERSPECTIVE</span>
+    <span>SCROLL TO EXPLORE ↓</span>
+  </div>
 </section>
-      
-    </main>
 
-    <footer>
-        © 2026 GNZ. THE NEXT GENERATION.
-    </footer>
+<section class="intro section-pad" id="about">
+  <div class="section-kicker">01 / ABOUT GNZ</div>
 
+  <div class="intro-grid">
+    <div>
+      <p class="eyebrow dark">WHO WE ARE</p>
+      <h2>Young voices.<br><em>Global outlook.</em></h2>
+    </div>
+
+    <div class="intro-text">
+      <p class="lead">
+        GNZ is an international youth-led initiative built around the belief that age should never limit curiosity, understanding or contribution.
+      </p>
+
+      <p>
+        We bring young people together to explore global affairs, exchange ideas and take part in meaningful conversations about the world around them. Through online and offline initiatives, GNZ aims to make informed perspectives more visible and accessible.
+      </p>
+
+      <a class="under-link" href="#contact">Get to know our work <span>↗</span></a>
+    </div>
+  </div>
+
+  <div class="pillars">
+    <article>
+      <span>G</span>
+      <h3>Global perspectives</h3>
+      <p>Looking beyond borders to understand the issues shaping our shared world.</p>
+    </article>
+
+    <article>
+      <span>N</span>
+      <h3>New narratives</h3>
+      <p>Making room for fresh ideas, thoughtful dialogue and diverse viewpoints.</p>
+    </article>
+
+    <article>
+      <span>Z</span>
+      <h3>Zero limitations by age</h3>
+      <p>Recognising that curiosity and potential are not defined by a number.</p>
+    </article>
+  </div>
+</section>
+
+<section class="philosophy">
+  <div class="philosophy-mark">“</div>
+
+  <div class="philosophy-content">
+    <p class="eyebrow">THE GNZ PHILOSOPHY</p>
+
+    <blockquote>
+      Age is a measure of time, never a measure of potential.
+    </blockquote>
+
+    <p>
+      We are not waiting for the world to hand us a seat at the table. We are preparing, questioning and contributing to the conversations that shape it. We are more than a generation defined by trends. We are individuals with perspectives, convictions, curiosity and the courage to engage with the world beyond ourselves.
+    </p>
+  </div>
+
+  <div class="philosophy-foot">THE GNZ BELIEF / 001</div>
+</section>
+
+<section class="programme section-pad" id="programme">
+  <div class="section-kicker">02 / FLAGSHIP PROGRAMME</div>
+
+  <div class="programme-head">
+    <div>
+      <p class="eyebrow dark">OUR FIRST INITIATIVE</p>
+      <h2>From awareness<br>to <em>perspective.</em></h2>
+    </div>
+
+    <p class="programme-summary">
+      GNZ's first flagship programme is designed as a focused, three-week learning and engagement experience. Participants will explore global themes, exchange perspectives and develop a more informed understanding of the world.
+    </p>
+  </div>
+
+  <div class="programme-card">
+    <div class="programme-card-top">
+      <span>GNZ FLAGSHIP / PROGRAMME 01</span>
+      <span>THREE-WEEK FORMAT</span>
+    </div>
+
+    <div class="programme-card-main">
+      <div>
+        <p class="eyebrow">A SHARED LEARNING EXPERIENCE</p>
+        <h3>Understand.<br>Discuss.<br><em>Contribute.</em></h3>
+      </div>
+
+      <div class="programme-details">
+        <div>
+          <span>01</span>
+          <p><b>Explore</b><br>Build context around selected global issues through guided resources.</p>
+        </div>
+
+        <div>
+          <span>02</span>
+          <p><b>Exchange</b><br>Discuss perspectives with participants from different backgrounds.</p>
+        </div>
+
+        <div>
+          <span>03</span>
+          <p><b>Reflect</b><br>Develop considered insights and contribute to a collective outcome.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="programme-card-bottom">
+      <span>OPEN TO APPLICANTS AGED 13–30</span>
+      <a href="#apply">APPLICATION INFORMATION ↗</a>
+    </div>
+  </div>
+
+  <p class="small-note">
+    Programme dates, selection criteria, delivery format and detailed curriculum will be published in the official concept note before applications open.
+  </p>
+</section>
+
+<section class="roadmap section-pad" id="roadmap">
+  <div class="section-kicker">03 / LAUNCH ROADMAP</div>
+
+  <div class="roadmap-head">
+    <h2>One step at a time.<br><em>One world in mind.</em></h2>
+    <p>
+      A clear pathway from introducing GNZ to sharing the collective perspectives developed through our first programme.
+    </p>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <span class="timeline-no">01</span>
+      <div>
+        <h3>Publish GNZ's official introduction</h3>
+        <p>Introduce the organisation, its purpose and guiding philosophy.</p>
+      </div>
+      <span class="timeline-status">PLANNED</span>
+    </div>
+
+    <div class="timeline-item">
+      <span class="timeline-no">02</span>
+      <div>
+        <h3>Announce the first flagship programme</h3>
+        <p>Share the programme theme, format and participation details.</p>
+      </div>
+      <span class="timeline-status">PLANNED</span>
+    </div>
+
+    <div class="timeline-item">
+      <span class="timeline-no">03</span>
+      <div>
+        <h3>Release the concept note and objectives</h3>
+        <p>Publish the framework, learning objectives and expectations.</p>
+      </div>
+      <span class="timeline-status">PLANNED</span>
+    </div>
+
+    <div class="timeline-item">
+      <span class="timeline-no">04</span>
+      <div>
+        <h3>Open applications internationally</h3>
+        <p>Invite eligible young people from different countries to apply.</p>
+      </div>
+      <span class="timeline-status">PLANNED</span>
+    </div>
+
+    <div class="timeline-item">
+      <span class="timeline-no">05</span>
+      <div>
+        <h3>Select participants</h3>
+        <p>Review applications using published, fair selection criteria.</p>
+      </div>
+      <span class="timeline-status">PLANNED</span>
+    </div>
+
+    <div class="timeline-item">
+      <span class="timeline-no">06</span>
+      <div>
+        <h3>Conduct the three-week programme</h3>
+        <p>Facilitate learning, dialogue and collaborative reflection.</p>
+      </div>
+      <span class="timeline-status">PLANNED</span>
+    </div>
+
+    <div class="timeline-item">
+      <span class="timeline-no">07</span>
+      <div>
+        <h3>Publish the GNZ Global Youth Perspectives Report</h3>
+        <p>Share key themes, reflections and collective insights.</p>
+      </div>
+      <span class="timeline-status">PLANNED</span>
+    </div>
+  </div>
+</section>
+
+<section class="apply-section section-pad" id="apply">
+  <div class="section-kicker">04 / PARTICIPATE</div>
+
+  <div class="apply-grid">
+    <div>
+      <p class="eyebrow">YOUR PERSPECTIVE MATTERS</p>
+      <h2>Be part of<br>the <em>conversation.</em></h2>
+
+      <p class="apply-copy">
+        GNZ intends to welcome young people from across the world who are curious about global affairs and open to learning from different perspectives.
+      </p>
+
+      <div class="apply-facts">
+        <div>
+          <span>AGE RANGE</span>
+          <b>13–30 years</b>
+        </div>
+
+        <div>
+          <span>REACH</span>
+          <b>International</b>
+        </div>
+
+        <div>
+          <span>FORMAT</span>
+          <b>Online & offline initiatives</b>
+        </div>
+      </div>
+    </div>
+
+    <div class="application-box">
+      <span class="box-index">APPLICATION DESK / 001</span>
+      <h3>Applications are not yet open.</h3>
+
+      <p>
+        The official application form will be activated after the programme announcement and concept note are published. Follow GNZ for the opening announcement.
+      </p>
+
+      <a class="button button-dark" href="#contact">
+        Register your interest <span>↗</span>
+      </a>
+
+      <p class="form-disclaimer">
+        This is an interest enquiry, not a programme application or acceptance.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="impact section-pad" id="impact">
+  <div class="section-kicker">05 / OUR IMPACT</div>
+
+  <div class="impact-grid">
+    <div>
+      <p class="eyebrow">MEANINGFUL WORK, MEASURED HONESTLY</p>
+      <h2>Ideas into<br><em>understanding.</em></h2>
+    </div>
+
+    <div>
+      <p class="lead">
+        GNZ is at the beginning of its journey. Our impact will be built through the quality of participation, the perspectives shared and the learning that follows.
+      </p>
+
+      <p>
+        After the first programme, GNZ plans to publish a Global Youth Perspectives Report documenting themes and insights from the experience. We will share verified programme outcomes here as initiatives are completed.
+      </p>
+    </div>
+  </div>
+
+  <div class="impact-strip">
+    <div><b>01</b><span>FLAGSHIP PROGRAMME</span></div>
+    <div><b>03</b><span>WEEKS OF ENGAGEMENT</span></div>
+    <div><b>∞</b><span>PERSPECTIVES TO EXPLORE</span></div>
+  </div>
+</section>
+
+<section class="contact section-pad" id="contact">
+  <div class="section-kicker">06 / CONTACT & CONNECT</div>
+
+  <div class="contact-grid">
+    <div>
+      <p class="eyebrow">LET'S START A CONVERSATION</p>
+      <h2>Across borders.<br><em>In conversation.</em></h2>
+
+      <p>
+        For general enquiries, collaboration ideas or updates about upcoming GNZ initiatives, leave a message.
+      </p>
+
+      <p class="contact-warning">
+        The contact form below is a front-end preview. Connect a form service before publishing to receive submissions.
+      </p>
+    </div>
+
+    <form class="contact-form" name="gnz-interest" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="gnz-interest">
+
+      <p class="hidden">
+        <label>Don't fill this out: <input name="bot-field"></label>
+      </p>
+
+      <label>
+        Your name
+        <input name="name" required placeholder="Enter your name">
+      </label>
+
+      <label>
+        Email address
+        <input type="email" name="email" required placeholder="you@example.com">
+      </label>
+
+      <label>
+        Country
+        <input name="country" placeholder="Where are you writing from?">
+      </label>
+
+      <label>
+        Message
+        <textarea name="message" rows="4" required placeholder="Tell us what you'd like to connect about..."></textarea>
+      </label>
+
+      <button class="button button-light" type="submit">
+        Send enquiry <span>↗</span>
+      </button>
+
+      <p class="form-disclaimer">
+        Please do not include sensitive personal information. If you are under 18, involve a parent or trusted adult before sharing personal contact details.
+      </p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-top">
+    <a class="brand brand-footer" href="#home">
+      <span class="brand-mark">G<span>N</span>Z</span>
+      <small>GLOBAL YOUTH PERSPECTIVES</small>
+    </a>
+
+    <p>
+      Global perspectives.<br>
+      New narratives.<br>
+      Zero limitations by age.
+    </p>
+
+    <a class="back-top" href="#home">BACK TO TOP ↑</a>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© <span id="year"></span> GNZ. ALL RIGHTS RESERVED.</span>
+    <span>AN INITIATIVE IN DEVELOPMENT</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
-</html>
+</html>      
+          
+       
+  
+   
