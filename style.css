@@ -1037,7 +1037,214 @@ h2 em,
     scroll-behavior: auto;
   }
 }
-      
+
+/* =================================
+   GNZ ABOUT & INITIATIVES DESIGN
+================================= */
+
+.gnz-about {
+  background: #101e38;
+  color: #eee5d3;
+  padding: 90px 8%;
+}
+
+.gnz-label {
+  display: block;
+  color: #b9a98b;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.gnz-intro {
+  max-width: 850px;
+  margin: 0 auto 110px;
+}
+
+.gnz-intro h2,
+.gnz-heading h2,
+.gnz-principles h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(34px, 5vw, 54px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin-bottom: 28px;
+}
+
+.gnz-intro p,
+.gnz-heading p,
+.gnz-principles p {
+  color: #c8c1b4;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+.gnz-work {
+  margin-bottom: 120px;
+}
+
+.gnz-heading {
+  max-width: 650px;
+  margin-bottom: 50px;
+}
+
+.gnz-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.gnz-card {
+  border: 1px solid rgba(238,229,211,0.2);
+  overflow: hidden;
+  transition: transform 0.35s ease,
+              background 0.35s ease;
+}
+
+.gnz-card:hover {
+  transform: translateY(-6px);
+  background: #192b49;
+}
+
+.gnz-card img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  filter: brightness(0.86);
+  transition: filter 0.4s ease;
+}
+
+.gnz-card:hover img {
+  filter: brightness(1);
+}
+
+.gnz-card-content {
+  padding: 24px;
+}
+
+.gnz-card-content span {
+  color: #b9a98b;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.gnz-card h3,
+.gnz-operation-item h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  font-weight: 500;
+  margin: 17px 0 12px;
+}
+
+.gnz-card p,
+.gnz-operation-item p {
+  color: #c8c1b4;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.gnz-operation {
+  margin-bottom: 110px;
+}
+
+.gnz-operation-list {
+  border-top: 1px solid rgba(238,229,211,0.2);
+}
+
+.gnz-operation-item {
+  display: flex;
+  gap: 30px;
+  padding: 27px 0;
+  border-bottom: 1px solid rgba(238,229,211,0.2);
+}
+
+.gnz-operation-item > span {
+  color: #b9a98b;
+  font-size: 14px;
+  padding-top: 17px;
+}
+
+.gnz-operation-item h3 {
+  margin-top: 10px;
+}
+
+.gnz-operation-item p {
+  max-width: 700px;
+}
+
+.gnz-principles {
+  border-top: 1px solid rgba(238,229,211,0.25);
+  padding-top: 65px;
+  max-width: 800px;
+}
+
+.gnz-principles h2 {
+  font-size: clamp(32px, 4vw, 45px);
+}
+
+.gnz-closing {
+  color: #eee5d3 !important;
+  font-family: 'Playfair Display', serif;
+  font-size: 21px !important;
+  margin-top: 35px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .gnz-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .gnz-about {
+    padding: 65px 6%;
+  }
+
+  .gnz-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gnz-card img {
+    height: 230px;
+  }
+
+  .gnz-intro {
+    margin-bottom: 75px;
+  }
+
+  .gnz-work,
+  .gnz-operation {
+    margin-bottom: 80px;
+  }
+
+  .gnz-operation-item {
+    gap: 18px;
+  }
+}
+
+/* SUBTLE ENTRANCE ANIMATION */
+
+@media (prefers-reduced-motion: no-preference) {
+  .gnz-card {
+    animation: gnzFade 0.8s ease both;
+  }
+
+  @keyframes gnzFade {
+    from {
+      opacity: 0;
+      transform: translateY(15px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
     
 
 
