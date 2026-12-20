@@ -1,5 +1,7 @@
 
-/* GNZ — Generation Next */
+/* =================================
+   GNZ — GLOBAL PERSPECTIVES
+   ================================= */
 
 * {
     margin: 0;
@@ -12,87 +14,110 @@ html {
 }
 
 body {
-    background-color: #101B2B;
+    background: #101B2B;
     color: #E9DFC9;
     font-family: Georgia, serif;
+    overflow-x: hidden;
 }
 
-/* Navigation */
+/* HEADER */
 
-header {
+.site-header {
+    width: 100%;
+    min-height: 110px;
+    padding: 25px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 28px 8%;
     border-bottom: 1px solid #344052;
 }
 
+.brand {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
 .logo {
-    font-size: 30px;
-    font-weight: bold;
-    letter-spacing: 4px;
+    width: 72px;
+    height: 72px;
+    object-fit: contain;
+}
+
+.brand-fallback {
+    color: #E9DFC9;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    letter-spacing: 5px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
 }
 
 nav a {
     color: #E9DFC9;
     text-decoration: none;
-    margin-left: 28px;
     font-family: Arial, sans-serif;
-    font-size: 13px;
-    transition: 0.3s;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    transition: color 0.3s;
 }
 
 nav a:hover {
     color: #BDAF96;
 }
 
-/* Hero section */
+/* HOME */
 
 .hero {
-    min-height: 80vh;
+    min-height: 85vh;
+    width: 100%;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: 80px 12%;
+    align-items: flex-start;
+    padding: 100px 12%;
 }
 
-.tagline {
+.tagline,
+.section-label {
     font-family: Arial, sans-serif;
     font-size: 12px;
     letter-spacing: 4px;
-    margin-bottom: 35px;
     color: #BDAF96;
+    margin-bottom: 35px;
 }
 
 h1 {
-    font-size: clamp(45px, 8vw, 90px);
+    width: 100%;
+    max-width: 1050px;
+    font-size: clamp(45px, 7vw, 96px);
     font-weight: normal;
-    line-height: 1.1;
-    max-width: 850px;
-    margin-bottom: 30px;
+    line-height: 1.08;
+    margin-bottom: 35px;
 }
 
 .intro {
+    max-width: 650px;
+    color: #D0C6B4;
     font-family: Arial, sans-serif;
     font-size: 16px;
     line-height: 1.9;
-    max-width: 650px;
-    color: #D0C6B4;
 }
-
-/* Button */
 
 .button {
     display: inline-block;
-    margin-top: 38px;
-    padding: 15px 28px;
+    margin-top: 40px;
+    padding: 16px 30px;
     border: 1px solid #C8B99E;
     color: #E9DFC9;
     text-decoration: none;
     font-family: Arial, sans-serif;
-    font-size: 13px;
-    letter-spacing: 1px;
-    width: fit-content;
+    font-size: 12px;
+    letter-spacing: 2px;
     transition: 0.3s;
 }
 
@@ -101,30 +126,128 @@ h1 {
     color: #101B2B;
 }
 
-/* Footer */
+/* CONTENT SECTIONS */
 
-footer {
-    padding: 25px 8%;
+.content-section {
+    padding: 120px 12%;
     border-top: 1px solid #344052;
-    font-family: Arial, sans-serif;
-    font-size: 12px;
-    color: #BDAF96;
 }
 
-/* Mobile */
+.content-section h2,
+.join-section h2 {
+    max-width: 850px;
+    font-size: clamp(38px, 5.5vw, 72px);
+    font-weight: normal;
+    line-height: 1.15;
+    margin-bottom: 35px;
+}
 
-@media (max-width: 600px) {
-    header {
+.content-section > p:not(.section-label),
+.join-section > p:not(.section-label) {
+    max-width: 700px;
+    color: #D0C6B4;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.philosophy {
+    background: #142237;
+}
+
+/* JOIN SECTION */
+
+.join-section {
+    padding: 120px 12%;
+    border-top: 1px solid #344052;
+}
+
+.coming-soon {
+    margin-top: 45px;
+    font-size: 11px !important;
+    letter-spacing: 3px;
+    color: #BDAF96 !important;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 35px 8%;
+    border-top: 1px solid #344052;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: #BDAF96;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .site-header {
+        padding: 22px 6%;
         flex-direction: column;
-        gap: 20px;
+        gap: 24px;
+    }
+
+    .logo {
+        width: 65px;
+        height: 65px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
     }
 
     nav a {
-        margin: 0 8px;
-        font-size: 11px;
+        font-size: 10px;
     }
 
     .hero {
-        padding: 70px 8%;
+        min-height: 75vh;
+        padding: 85px 8%;
+    }
+
+    h1 {
+        font-size: clamp(42px, 11vw, 65px);
+    }
+
+    .tagline,
+    .section-label {
+        font-size: 10px;
+        letter-spacing: 2.5px;
+    }
+
+    .intro {
+        font-size: 14px;
+    }
+
+    .content-section,
+    .join-section {
+        padding: 85px 8%;
+    }
+
+    .content-section h2,
+    .join-section h2 {
+        font-size: 43px;
+    }
+
+    footer {
+        padding: 30px 8%;
+        flex-direction: column;
+        line-height: 1.8;
     }
 }
+
+
+
+
+
+
+    
+    
