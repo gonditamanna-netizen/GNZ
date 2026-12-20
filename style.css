@@ -430,6 +430,23 @@ EST. TO CONNECT IDEAS ACROSS BORDERS
   </div>
 </footer>
 
+.contact-info {
+  text-align: center;
+  padding: 50px 20px;
+  color: #e8dcc4;
+}
+
+.contact-info a {
+  color: #e8dcc4;
+  text-decoration: none;
+  font-size: 18px;
+  border-bottom: 1px solid #e8dcc4;
+  padding-bottom: 5px;
+}
+
+.contact-info a:hover {
+  opacity: 0.7;
+}
 <script src="script.js"></script>
 </body>
 </html>
